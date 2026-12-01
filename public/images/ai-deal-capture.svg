@@ -8,7 +8,7 @@
     <text x="22" y="126" font-size="22">Agreed quantity</text>
     <text x="300" y="126" font-size="22">500 MMBtu</text>
     <text x="22" y="184" font-size="22">Delivery hub</text>
-    <rect x="300" y="158" width="211" height="38" fill="#fffaf0" stroke="#785447" stroke-dasharray="5 3"/>
+    <text x="300" y="184" fill="#650e19" font-size="22">Not specified</text>
     <text x="22" y="237" fill="#650e19" font-size="21">Confirm the delivery hub with the counterparty.</text>
   </g>
 </svg>
